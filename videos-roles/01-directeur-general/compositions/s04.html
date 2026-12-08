@@ -1,0 +1,56 @@
+<template>
+<style>
+#root{position:absolute;inset:0;overflow:hidden;font-family:Inter,sans-serif;color:#0B1B33;}
+.w{display:inline-block;will-change:filter,opacity}
+.acc{color:#D94E2A}
+.label{font:700 28px/1.2 Inter,sans-serif;color:#0042BD;letter-spacing:0}
+.head{font:700 78px/1.04 Oswald,sans-serif;color:#0B1B33;letter-spacing:-0.5px}
+.detail{font:400 32px/1.42 Inter,sans-serif;color:#475569}
+
+#s04-all{position:absolute;inset:0;background:#F4F6F9}
+#s04-txt{position:absolute;left:1290px;top:0;bottom:0;width:600px;display:flex;flex-direction:column;justify-content:center}
+#s04-head{margin-top:16px}
+#s04-detail{margin-top:30px}
+#s04-win{position:absolute;left:100px;top:206px;width:1100px;height:688px;border-radius:20px;overflow:hidden;background:#fff;box-shadow:0 34px 70px -26px rgba(11,27,51,.42),0 0 0 1px rgba(11,27,51,.07)}
+#s04-cam{position:absolute;left:0;top:0;width:1100px;height:688px;transform-origin:0 0}
+#s04-sc .shot{position:absolute;left:0;top:0;width:1100px;height:688px}
+#s04-sc .hl{position:absolute;border-style:solid;border-color:#0042BD;box-shadow:0 0 0 4.71px rgba(0,66,189,.14)}
+#s04-cur{position:absolute;left:0;top:0;width:40px;height:40px;transform-origin:6px 4px}
+#s04-cur svg{width:100%;height:100%}</style>
+<div id="root" data-composition-id="s04" data-width="1920" data-height="1080">
+<div id="s04-sc" class="scene" style="position:absolute;inset:0">
+<div id="s04-all" class="all">
+  <div id="s04-txt" class="txt" data-hold>
+    <div id="s04-label" class="label">Direction générale</div>
+    <div id="s04-head" class="head"><span class="w hw">Chaque</span> <span class="w hw">document</span> <span class="w hw">officiel,</span> <span class="w hw acc">classé</span></div>
+    <div id="s04-detail" class="detail">Statuts, agréments, contrats, assurances. Le cadenas marque ce que lui seul peut ouvrir.</div>
+  </div>
+  <div id="s04-win" class="win" data-layout-allow-overflow>
+    <div id="s04-cam" class="cam">
+      <img id="s04-img1" class="shot" src="assets/captures/dg_direction.png" alt="">
+      
+      <div id="s04-hl1" class="hl" style="left:216.86px;top:389.5px;width:204.89px;height:295.03px;border-width:2.09px;border-radius:6.28px"></div><div id="s04-hl2" class="hl" style="left:433.36px;top:461.62px;width:645.78px;height:58.35px;border-width:2.9px;border-radius:8.7px"></div>
+    </div>
+    
+  </div>
+</div>
+</div>
+</div>
+<script>
+(function(){
+const tl = gsap.timeline({ paused: true });
+
+tl.fromTo("#s04-win",{x:-90,opacity:0,filter:"blur(14px)"},{x:0,opacity:1,filter:"blur(0px)",duration:0.6,ease:"expo.out"},0.02);
+tl.fromTo("#s04-label",{opacity:0},{opacity:1,duration:0.25,ease:"power2.out"},0.2);
+tl.fromTo("#s04-head .hw",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:0.14,ease:"power3.out",stagger:0.067},0.3);
+tl.fromTo("#s04-detail",{opacity:0,filter:"blur(8px)"},{opacity:1,filter:"blur(0px)",duration:0.2,ease:"power4.out"},0.95);
+tl.fromTo("#s04-cam",{scale:1,x:0,y:0},{scale:1.91,x:-58.64,y:-623.43,duration:1.2,ease:"power2.inOut"},0.85);
+tl.fromTo("#s04-hl1",{opacity:0,scale:1.04},{opacity:1,scale:1,duration:0.3,ease:"power3.out"},2.1);
+tl.to("#s04-hl1",{opacity:0,duration:0.15,ease:"power2.in"},3.6);
+tl.to("#s04-cam",{scale:1.38,x:-419.42,y:-262.33,duration:1.1,ease:"power2.inOut"},3.65);
+tl.fromTo("#s04-hl2",{opacity:0,scale:1.04},{opacity:1,scale:1,duration:0.3,ease:"power3.out"},4.8);
+tl.to("#s04-all",{opacity:0,filter:"blur(8px)",duration:0.25,ease:"power3.in"},6.9);
+window.__timelines["s04"] = tl;
+})();
+</script>
+</template>

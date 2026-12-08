@@ -1,0 +1,50 @@
+<template>
+<style>
+#root{position:absolute;inset:0;overflow:hidden;font-family:Inter,sans-serif;color:#0B1B33;}
+.w{display:inline-block;will-change:filter,opacity}
+.acc{color:#D94E2A}
+.label{font:700 28px/1.2 Inter,sans-serif;color:#0042BD;letter-spacing:0}
+.head{font:700 78px/1.04 Oswald,sans-serif;color:#0B1B33;letter-spacing:-0.5px}
+.detail{font:400 32px/1.42 Inter,sans-serif;color:#475569}
+
+#s01-ground{position:absolute;inset:0;background:#0042BD}
+#s01-txt{position:absolute;left:150px;top:250px;width:1100px}
+#s01-when{font:700 34px/1 Inter,sans-serif;color:rgba(255,255,255,.78)}
+#s01-name{margin-top:26px;font:700 176px/0.98 Oswald,sans-serif;color:#fff;letter-spacing:-1px;white-space:nowrap}
+#s01-name .l{display:inline-block}
+#s01-role{margin-top:26px;font:400 46px/1.2 Inter,sans-serif;color:#fff}
+#s01-avs{position:absolute;right:110px;top:230px;width:360px;height:360px}
+#s01-avs.many{right:110px;width:715px;height:360px;top:270px}
+#s01-avs .av{position:absolute;left:0;top:0;width:360px;height:360px;border-radius:50%;display:flex;align-items:center;justify-content:center;font:700 136px/1 Oswald,sans-serif;color:#fff;box-shadow:0 0 0 12px rgba(255,255,255,.16)}
+#s01-strip{position:absolute;left:0;top:0;width:1920px;height:1080px;background:#F4F6F9;transform-origin:0% 100%}
+#s01-need{position:absolute;left:150px;top:890px;width:1650px;font:700 66px/1.1 Oswald,sans-serif;color:#0B1B33}</style>
+<div id="root" data-composition-id="s01" data-width="1920" data-height="1080">
+<div id="s01-sc" class="scene" style="position:absolute;inset:0">
+<div id="s01-ground" class="ground"></div>
+<div id="s01-txt" class="txt">
+  <div id="s01-when" class="when">07:45 · Hub de Matadi</div>
+  <div id="s01-name" class="name"><span class="l">J</span><span class="l">o</span><span class="l">ë</span><span class="l">l</span><span class="l">&nbsp;</span><span class="l">M</span><span class="l">b</span><span class="l">u</span><span class="l">y</span><span class="l">i</span></div>
+  <div id="s01-role" class="role">Déclarant en douane</div>
+</div>
+<div id="s01-avs" class="avs"><div id="s01-av0" class="av" style="background:#D97706;">JM</div></div>
+<div id="s01-strip" class="strip"></div>
+<div id="s01-need" class="need"><span class="w nw">Une</span> <span class="w nw">franchise</span> <span class="w nw">expire</span> <span class="w nw acc">demain</span> <span class="w nw">sur</span> <span class="w nw">BT-IMP-26-0421.</span></div>
+</div>
+</div>
+<script>
+(function(){
+const tl = gsap.timeline({ paused: true });
+
+tl.fromTo("#s01-when",{opacity:0.5},{opacity:1,duration:0.2,ease:"power2.out"},0.1);
+tl.fromTo("#s01-name .l",{opacity:0.3,filter:"blur(4px)"},{opacity:1,filter:"blur(0px)",duration:0.18,ease:"power3.out",stagger:0.045},0.3);
+tl.fromTo("#s01-role",{opacity:0,filter:"blur(8px)"},{opacity:1,filter:"blur(0px)",duration:0.2,ease:"power4.out"},0.95);
+tl.fromTo("#s01-avs .av",{scale:0.6,opacity:0.35},{scale:1,opacity:1,duration:0.7,ease:"back.out(1.5)",stagger:0.09},0.35);
+tl.fromTo("#s01-strip",{scaleX:0,scaleY:0.2},{scaleX:1,scaleY:0.2,duration:0.6,ease:"expo.out"},1.4);
+tl.fromTo("#s01-need .nw",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:0.14,ease:"power3.out",stagger:0.067},1.7);
+tl.to("#s01-need",{opacity:0,filter:"blur(8px)",duration:0.2,ease:"power3.in"},4.5);
+tl.to("#s01-strip",{scaleY:1,duration:0.6,ease:"power2.inOut"},4.55);
+tl.to(["#s01-txt","#s01-avs"],{opacity:0,duration:0.3,ease:"power2.in"},4.65);
+window.__timelines["s01"] = tl;
+})();
+</script>
+</template>

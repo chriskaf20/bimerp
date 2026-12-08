@@ -1,0 +1,53 @@
+<template>
+<style>
+#root{position:absolute;inset:0;overflow:hidden;font-family:Inter,sans-serif;color:#0B1B33;}
+.w{display:inline-block;will-change:filter,opacity}
+.acc{color:#D94E2A}
+.label{font:700 28px/1.2 Inter,sans-serif;color:#0042BD;letter-spacing:0}
+.head{font:700 78px/1.04 Oswald,sans-serif;color:#0B1B33;letter-spacing:-0.5px}
+.detail{font:400 32px/1.42 Inter,sans-serif;color:#475569}
+
+#s07-all{position:absolute;inset:0;background:#F4F6F9}
+#s07-txt{position:absolute;left:130px;top:0;bottom:0;width:520px;display:flex;flex-direction:column;justify-content:center}
+#s07-head{margin-top:16px}
+#s07-detail{margin-top:30px}
+#s07-win{position:absolute;left:720px;top:206px;width:1100px;height:688px;border-radius:20px;overflow:hidden;background:#fff;box-shadow:0 34px 70px -26px rgba(11,27,51,.42),0 0 0 1px rgba(11,27,51,.07)}
+#s07-cam{position:absolute;left:0;top:0;width:1100px;height:688px;transform-origin:0 0}
+#s07-sc .shot{position:absolute;left:0;top:0;width:1100px;height:688px}
+#s07-sc .hl{position:absolute;border-style:solid;border-color:#0042BD;box-shadow:0 0 0 5.17px rgba(0,66,189,.14)}
+#s07-cur{position:absolute;left:0;top:0;width:40px;height:40px;transform-origin:6px 4px}
+#s07-cur svg{width:100%;height:100%}</style>
+<div id="root" data-composition-id="s07" data-width="1920" data-height="1080">
+<div id="s07-sc" class="scene" style="position:absolute;inset:0">
+<div id="s07-all" class="all">
+  <div id="s07-txt" class="txt" data-hold>
+    <div id="s07-label" class="label">Contrôle des accès</div>
+    <div id="s07-head" class="head"><span class="w hw">Voir</span> <span class="w hw">l’ERP</span> <span class="w hw">avec</span> <span class="w hw">les</span> <span class="w hw">yeux</span> <span class="w hw">d’un</span> <span class="w hw acc">employé</span></div>
+    <div id="s07-detail" class="detail">Il change de profil en direct pour vérifier ce que chacun voit.</div>
+  </div>
+  <div id="s07-win" class="win" data-layout-allow-overflow>
+    <div id="s07-cam" class="cam">
+      <img id="s07-img1" class="shot" src="assets/captures/dg_switch.png" alt="">
+      
+      <div id="s07-hl1" class="hl" style="left:852.11px;top:43.15px;width:226.9px;height:323.91px;border-width:2.3px;border-radius:6.9px"></div>
+    </div>
+    
+  </div>
+</div>
+</div>
+</div>
+<script>
+(function(){
+const tl = gsap.timeline({ paused: true });
+
+tl.fromTo("#s07-win",{x:90,opacity:0,filter:"blur(14px)"},{x:0,opacity:1,filter:"blur(0px)",duration:0.6,ease:"expo.out"},0.02);
+tl.fromTo("#s07-label",{opacity:0},{opacity:1,duration:0.25,ease:"power2.out"},0.2);
+tl.fromTo("#s07-head .hw",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:0.14,ease:"power3.out",stagger:0.067},0.3);
+tl.fromTo("#s07-detail",{opacity:0,filter:"blur(8px)"},{opacity:1,filter:"blur(0px)",duration:0.2,ease:"power4.out"},0.95);
+tl.fromTo("#s07-cam",{scale:1,x:0,y:0},{scale:1.74,x:-809.82,y:-12.1,duration:1.2,ease:"power2.inOut"},0.85);
+tl.fromTo("#s07-hl1",{opacity:0,scale:1.04},{opacity:1,scale:1,duration:0.3,ease:"power3.out"},2.1);
+tl.to("#s07-all",{opacity:0,filter:"blur(8px)",duration:0.25,ease:"power3.in"},6.7);
+window.__timelines["s07"] = tl;
+})();
+</script>
+</template>

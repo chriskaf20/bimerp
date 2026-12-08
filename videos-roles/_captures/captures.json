@@ -1,0 +1,771 @@
+{
+ "login": {
+  "file": "login.png",
+  "w": 1440,
+  "h": 900,
+  "boxes": {
+   "profils": [
+    873,
+    111,
+    448,
+    678
+   ],
+   "titre": [
+    48,
+    338,
+    512,
+    114
+   ]
+  }
+ },
+ "dg_dash": {
+  "file": "dg_dash.png",
+  "w": 1440,
+  "h": 900,
+  "boxes": {
+   "menu": [
+    0,
+    64,
+    256,
+    731
+   ],
+   "kpis": [
+    288,
+    206,
+    1120,
+    168
+   ],
+   "ca": [
+    288,
+    397,
+    739,
+    620
+   ],
+   "alertes": [
+    1051,
+    397,
+    357,
+    620
+   ]
+  }
+ },
+ "dg_direction": {
+  "file": "dg_direction.png",
+  "w": 1440,
+  "h": 900,
+  "boxes": {
+   "arbre": [
+    288,
+    514,
+    260,
+    378
+   ],
+   "tableau": [
+    573,
+    569,
+    834,
+    1471
+   ],
+   "confidentiel": [
+    573,
+    610,
+    834,
+    65
+   ]
+  }
+ },
+ "dg_parapheur": {
+  "file": "dg_parapheur.png",
+  "w": 1440,
+  "h": 900,
+  "boxes": {
+   "carte": [
+    288,
+    697,
+    550,
+    163
+   ],
+   "signer": [
+    722,
+    800,
+    95,
+    38
+   ]
+  }
+ },
+ "dg_parapheur_apres": {
+  "file": "dg_parapheur_apres.png",
+  "w": 1440,
+  "h": 900,
+  "boxes": {
+   "carte": [
+    288,
+    697,
+    550,
+    163
+   ],
+   "toast": [
+    991,
+    836,
+    429,
+    44
+   ]
+  }
+ },
+ "dg_missions": {
+  "file": "dg_missions.png",
+  "w": 1440,
+  "h": 900,
+  "boxes": {
+   "cartes": [
+    288,
+    562,
+    550,
+    203
+   ],
+   "kpis": [
+    288,
+    258,
+    1120,
+    168
+   ]
+  }
+ },
+ "dg_gantt": {
+  "file": "dg_gantt.png",
+  "w": 1440,
+  "h": 900,
+  "boxes": {
+   "gantt": [
+    288,
+    512,
+    1120,
+    485
+   ]
+  }
+ },
+ "dg_switch": {
+  "file": "dg_switch.png",
+  "w": 1440,
+  "h": 900,
+  "boxes": {
+   "menu": [
+    1120,
+    61,
+    288,
+    415
+   ]
+  }
+ },
+ "dg_portail": {
+  "file": "dg_portail.png",
+  "w": 1440,
+  "h": 900,
+  "boxes": {
+   "telephone": [
+    708,
+    414,
+    280,
+    464
+   ]
+  }
+ },
+ "dec_dash": {
+  "file": "dec_dash.png",
+  "w": 1440,
+  "h": 900,
+  "boxes": {
+   "menu": [
+    0,
+    64,
+    256,
+    731
+   ],
+   "kpis": [
+    288,
+    206,
+    1120,
+    168
+   ],
+   "franchises": [
+    288,
+    397,
+    739,
+    620
+   ],
+   "alertes": [
+    1051,
+    397,
+    357,
+    620
+   ]
+  }
+ },
+ "dec_dossier": {
+  "file": "dec_dossier.png",
+  "w": 1440,
+  "h": 900,
+  "boxes": {
+   "valider": [
+    730,
+    257,
+    228,
+    38
+   ],
+   "entete": [
+    288,
+    128,
+    1120,
+    356
+   ]
+  }
+ },
+ "dec_dossier_apres": {
+  "file": "dec_dossier_apres.png",
+  "w": 1440,
+  "h": 900,
+  "boxes": {
+   "valider": [
+    730,
+    257,
+    243,
+    38
+   ],
+   "entete": [
+    288,
+    128,
+    1120,
+    288
+   ],
+   "toast": [
+    960,
+    836,
+    460,
+    44
+   ]
+  }
+ },
+ "dec_relation": {
+  "file": "dec_relation.png",
+  "w": 1440,
+  "h": 900,
+  "boxes": {
+   "fil": [
+    288,
+    168,
+    1120,
+    704
+   ],
+   "saisie": [
+    645,
+    799,
+    591,
+    56
+   ],
+   "envoyer": [
+    1244,
+    799,
+    147,
+    56
+   ],
+   "boite": [
+    288,
+    168,
+    1120,
+    704
+   ]
+  }
+ },
+ "dec_relation_apres": {
+  "file": "dec_relation_apres.png",
+  "w": 1440,
+  "h": 900,
+  "boxes": {
+   "fil": [
+    288,
+    168,
+    1120,
+    822
+   ],
+   "toast": [
+    1144,
+    836,
+    276,
+    44
+   ]
+  }
+ },
+ "dec_logistique": {
+  "file": "dec_logistique.png",
+  "w": 1440,
+  "h": 900,
+  "boxes": {
+   "tableau": [
+    289,
+    464,
+    1183,
+    593
+   ]
+  }
+ },
+ "dec_conge": {
+  "file": "dec_conge.png",
+  "w": 1440,
+  "h": 900,
+  "boxes": {
+   "formulaire": [
+    288,
+    267,
+    739,
+    153
+   ],
+   "envoyer": [
+    815,
+    362,
+    191,
+    36
+   ],
+   "solde": [
+    1051,
+    485,
+    357,
+    144
+   ],
+   "bulletins": [
+    1051,
+    653,
+    357,
+    197
+   ]
+  }
+ },
+ "dec_conge_apres": {
+  "file": "dec_conge_apres.png",
+  "w": 1440,
+  "h": 900,
+  "boxes": {
+   "demandes": [
+    288,
+    443,
+    739,
+    194
+   ],
+   "solde": [
+    1051,
+    485,
+    357,
+    144
+   ],
+   "toast": [
+    1024,
+    836,
+    396,
+    44
+   ]
+  }
+ },
+ "dec_refus": {
+  "file": "dec_refus.png",
+  "w": 1440,
+  "h": 900,
+  "boxes": {
+   "bloc": [
+    624,
+    156,
+    448,
+    240
+   ],
+   "menu": [
+    0,
+    64,
+    256,
+    731
+   ]
+  }
+ },
+ "cpt_dash": {
+  "file": "cpt_dash.png",
+  "w": 1440,
+  "h": 900,
+  "boxes": {
+   "menu": [
+    0,
+    64,
+    256,
+    731
+   ],
+   "kpis": [
+    288,
+    206,
+    1120,
+    168
+   ],
+   "ca": [
+    288,
+    397,
+    739,
+    620
+   ]
+  }
+ },
+ "cpt_fact": {
+  "file": "cpt_fact.png",
+  "w": 1440,
+  "h": 900,
+  "boxes": {
+   "tableau": [
+    289,
+    461,
+    1118,
+    738
+   ],
+   "encaisser": [
+    1318,
+    521,
+    75,
+    24
+   ],
+   "kpis": [
+    288,
+    206,
+    1120,
+    168
+   ]
+  }
+ },
+ "cpt_fact_modal": {
+  "file": "cpt_fact_modal.png",
+  "w": 1440,
+  "h": 900,
+  "boxes": {
+   "modal": [
+    464,
+    54,
+    512,
+    484
+   ]
+  }
+ },
+ "cpt_treso": {
+  "file": "cpt_treso.png",
+  "w": 1440,
+  "h": 900,
+  "boxes": {
+   "valider": [
+    1304,
+    435,
+    68,
+    30
+   ],
+   "bloc": [
+    1051,
+    262,
+    357,
+    726
+   ]
+  }
+ },
+ "cpt_treso_apres": {
+  "file": "cpt_treso_apres.png",
+  "w": 1440,
+  "h": 900,
+  "boxes": {
+   "bloc": [
+    1051,
+    282,
+    357,
+    726
+   ],
+   "toast": [
+    1250,
+    836,
+    170,
+    44
+   ]
+  }
+ },
+ "cpt_paie": {
+  "file": "cpt_paie.png",
+  "w": 1440,
+  "h": 900,
+  "boxes": {
+   "livre": [
+    288,
+    267,
+    739,
+    1217
+   ],
+   "charges": [
+    1051,
+    267,
+    357,
+    1217
+   ]
+  }
+ },
+ "cpt_rapports": {
+  "file": "cpt_rapports.png",
+  "w": 1440,
+  "h": 900,
+  "boxes": {
+   "premier": [
+    288,
+    206,
+    548,
+    371
+   ],
+   "rentabilite": [
+    860,
+    600,
+    548,
+    461
+   ],
+   "delais": [
+    288,
+    206,
+    548,
+    371
+   ]
+  }
+ },
+ "cpt_direction": {
+  "file": "cpt_direction.png",
+  "w": 1440,
+  "h": 900,
+  "boxes": {
+   "titre": [
+    288,
+    92,
+    846,
+    90
+   ],
+   "arbre": [
+    288,
+    206,
+    260,
+    270
+   ]
+  }
+ },
+ "rh_personnel": {
+  "file": "rh_personnel.png",
+  "w": 1440,
+  "h": 900,
+  "boxes": {
+   "menu": [
+    0,
+    64,
+    256,
+    731
+   ],
+   "kpis": [
+    288,
+    260,
+    1120,
+    168
+   ],
+   "tableau": [
+    289,
+    586,
+    1118,
+    1170
+   ]
+  }
+ },
+ "rh_dossier": {
+  "file": "rh_dossier.png",
+  "w": 1440,
+  "h": 900,
+  "boxes": {
+   "tiroir": [
+    864,
+    0,
+    576,
+    900
+   ]
+  }
+ },
+ "rh_conges": {
+  "file": "rh_conges.png",
+  "w": 1440,
+  "h": 900,
+  "boxes": {
+   "tableau": [
+    288,
+    514,
+    739,
+    567
+   ],
+   "approuver": [
+    1136,
+    709,
+    103,
+    26
+   ],
+   "calendrier": [
+    1051,
+    514,
+    357,
+    567
+   ]
+  }
+ },
+ "rh_conges_apres": {
+  "file": "rh_conges_apres.png",
+  "w": 1440,
+  "h": 900,
+  "boxes": {
+   "ligne": [
+    289,
+    689,
+    963,
+    65
+   ],
+   "tableau": [
+    288,
+    514,
+    739,
+    567
+   ],
+   "toast": [
+    1094,
+    836,
+    326,
+    44
+   ]
+  }
+ },
+ "rh_presences": {
+  "file": "rh_presences.png",
+  "w": 1440,
+  "h": 900,
+  "boxes": {
+   "grille": [
+    288,
+    514,
+    1120,
+    1262
+   ]
+  }
+ },
+ "rh_recrutement": {
+  "file": "rh_recrutement.png",
+  "w": 1440,
+  "h": 900,
+  "boxes": {
+   "kanban": [
+    288,
+    514,
+    1120,
+    289
+   ]
+  }
+ },
+ "rh_biens": {
+  "file": "rh_biens.png",
+  "w": 1440,
+  "h": 900,
+  "boxes": {
+   "tableau": [
+    289,
+    506,
+    1118,
+    1383
+   ],
+   "kpis": [
+    288,
+    260,
+    1120,
+    168
+   ]
+  }
+ },
+ "cl_portail": {
+  "file": "cl_portail.png",
+  "w": 1440,
+  "h": 900,
+  "boxes": {
+   "liste": [
+    32,
+    176,
+    280,
+    560
+   ],
+   "etapes": [
+    353,
+    285,
+    1034,
+    380
+   ],
+   "docs": [
+    353,
+    685,
+    1034,
+    30
+   ],
+   "factures": [
+    32,
+    760,
+    1376,
+    96
+   ],
+   "cotation": [
+    1197,
+    104,
+    211,
+    36
+   ],
+   "titre": [
+    32,
+    92,
+    545,
+    40
+   ]
+  }
+ },
+ "cl_cotation": {
+  "file": "cl_cotation.png",
+  "w": 1440,
+  "h": 900,
+  "boxes": {
+   "cotation": [
+    1197,
+    104,
+    211,
+    36
+   ],
+   "toast": [
+    946,
+    836,
+    474,
+    44
+   ]
+  }
+ },
+ "cl_refus": {
+  "file": "cl_refus.png",
+  "w": 1440,
+  "h": 900,
+  "boxes": {
+   "bloc": [
+    496,
+    156,
+    448,
+    240
+   ]
+  }
+ },
+ "cpt_home": {
+  "file": "cpt_home.png",
+  "w": 1440,
+  "h": 900,
+  "boxes": {
+   "menu": [
+    0,
+    64,
+    256,
+    731
+   ]
+  }
+ }
+}

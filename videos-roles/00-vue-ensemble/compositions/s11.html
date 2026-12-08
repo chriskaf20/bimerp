@@ -1,0 +1,38 @@
+<template>
+<style>
+#root{position:absolute;inset:0;overflow:hidden;font-family:Inter,sans-serif;color:#0B1B33;}
+.w{display:inline-block;will-change:filter,opacity}
+.acc{color:#D94E2A}
+.label{font:700 28px/1.2 Inter,sans-serif;color:#0042BD;letter-spacing:0}
+.head{font:700 78px/1.04 Oswald,sans-serif;color:#0B1B33;letter-spacing:-0.5px}
+.detail{font:400 32px/1.42 Inter,sans-serif;color:#475569}
+
+#s11-all{position:absolute;inset:0;background:#F4F6F9}
+#s11-claim{position:absolute;left:150px;top:250px;width:1600px;font:700 104px/1.04 Oswald,sans-serif;color:#0B1B33;letter-spacing:-0.5px}
+#s11-mark{position:absolute;left:150px;top:640px;display:flex;align-items:center;gap:56px}
+#s11-logo{height:250px;width:354px;background:#fff;border-radius:24px;padding:18px 24px;box-shadow:0 24px 50px -24px rgba(11,27,51,.35)}
+#s11-logo img{height:100%;width:auto;display:block}
+#s11-tag{font:400 36px/1.35 Inter,sans-serif;color:#475569;max-width:900px}</style>
+<div id="root" data-composition-id="s11" data-width="1920" data-height="1080">
+<div id="s11-sc" class="scene" style="position:absolute;inset:0">
+<div id="s11-all" class="all">
+  <div id="s11-claim" class="claim" data-hold><span class="w cw">La</span> <span class="w cw">bonne</span> <span class="w cw">information,</span> <span class="w cw">à</span> <span class="w cw">la</span> <span class="w cw acc">bonne</span> <span class="w cw">personne</span></div>
+  <div id="s11-mark" class="mark">
+    <div id="s11-logo" class="logo"><img src="assets/bim-trans-logo.png" alt="BIM TRANS SARL"></div>
+    <div id="s11-tag" class="tag">ERP BIM TRANS · Transit, douane, transport et logistique</div>
+  </div>
+</div>
+</div>
+</div>
+<script>
+(function(){
+const tl = gsap.timeline({ paused: true });
+
+tl.fromTo("#s11-claim .cw",{color:"#C3CBD6"},{color:"#0B1B33",duration:0.12,ease:"none",stagger:0.08},0.3);
+tl.fromTo("#s11-claim .cw.acc",{color:"#C3CBD6"},{color:"#D94E2A",duration:0.12,ease:"none"},0.7);
+tl.fromTo("#s11-logo",{clipPath:"inset(0% 100% 0% 0% round 24px)",opacity:1},{clipPath:"inset(0% 0% 0% 0% round 24px)",duration:0.7,ease:"expo.out"},1.66);
+tl.fromTo("#s11-tag",{opacity:0,filter:"blur(8px)"},{opacity:1,filter:"blur(0px)",duration:0.25,ease:"power4.out"},2.01);
+window.__timelines["s11"] = tl;
+})();
+</script>
+</template>

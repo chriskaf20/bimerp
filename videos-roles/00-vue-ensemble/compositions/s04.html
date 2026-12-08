@@ -1,0 +1,60 @@
+<template>
+<style>
+#root{position:absolute;inset:0;overflow:hidden;font-family:Inter,sans-serif;color:#0B1B33;}
+.w{display:inline-block;will-change:filter,opacity}
+.acc{color:#D94E2A}
+.label{font:700 28px/1.2 Inter,sans-serif;color:#0042BD;letter-spacing:0}
+.head{font:700 78px/1.04 Oswald,sans-serif;color:#0B1B33;letter-spacing:-0.5px}
+.detail{font:400 32px/1.42 Inter,sans-serif;color:#475569}
+
+#s04-all{position:absolute;inset:0;background:#F4F6F9}
+#s04-crop{position:absolute;left:150px;top:110px;border-radius:22px;overflow:hidden;box-shadow:0 30px 60px -24px rgba(11,27,51,.45),0 0 0 1px rgba(11,27,51,.08)}
+#s04-crop img{position:absolute;max-width:none}
+#s04-txt{position:absolute;top:150px}
+#s04-who{display:flex;align-items:center;gap:22px;font:400 30px/1.25 Inter,sans-serif;color:#475569;margin-bottom:34px}
+#s04-who b{color:#0B1B33;font-weight:700;font-size:38px}
+#s04-who .dot{width:92px;height:92px;border-radius:50%;display:flex;align-items:center;justify-content:center;font:700 40px/1 Oswald,sans-serif;color:#fff;flex:none}
+#s04-head{margin-top:14px}
+#s04-sc .cols{display:flex;gap:70px;margin-top:48px}
+#s04-sc .cols .col{flex:1}
+#s04-sc .sub{font:700 28px/1.2 Inter,sans-serif;color:#475569;margin-bottom:18px}
+#s04-sc .it{display:flex;align-items:center;gap:18px;font:400 36px/1.25 Inter,sans-serif;padding:11px 0}
+#s04-sc .cols.two .it{font-size:32px}
+#s04-sc .it .ic{width:40px;height:40px;flex:none;display:flex}
+#s04-sc .it .ic svg{width:100%;height:100%}
+#s04-sc .it.yes .ic{color:#0042BD}
+#s04-sc .it.no{color:#475569}
+#s04-sc .it.no .ic{color:#D94E2A}
+#s04-sc .it .tx{position:relative}
+#s04-sc .it .strike{position:absolute;left:-4px;right:-4px;top:54%;height:3px;background:#D94E2A;transform-origin:0 50%;opacity:.8}
+#s04-sc .it.yes .strike{display:none}</style>
+<div id="root" data-composition-id="s04" data-width="1920" data-height="1080">
+<div id="s04-sc" class="scene" style="position:absolute;inset:0">
+<div id="s04-all" class="all">
+  <div id="s04-crop" class="crop" data-layout-allow-overflow style="width:301px;height:860px;background:#0B1B33"><img src="assets/captures/dec_dash.png" style="width:1694.12px;left:0px;top:-75.29px" alt=""></div>
+  <div id="s04-txt" class="txt" data-hold style="left:561px;width:1239px">
+    <div id="s04-who" class="who"><span class="dot" style="background:#D97706">JM</span><span><b>Joël Mbuyi</b><br>Déclarant en douane</span></div>
+    <div id="s04-label" class="label">Profil 2</div>
+    <div id="s04-head" class="head"><span class="w hw">Le</span> <span class="w hw">déclarant</span> <span class="w hw">voit</span> <span class="w hw">ses</span> <span class="w hw acc">dossiers</span></div>
+    <div class="cols two"><div class="col"><div class="sub">Ce qu’il peut faire</div><div class="it yes" id="s04-yes0"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="tx">Valider les étapes douane<i class="strike"></i></span></div><div class="it yes" id="s04-yes1"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="tx">Répondre aux clients<i class="strike"></i></span></div><div class="it yes" id="s04-yes2"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="tx">Suivre conteneurs et camions<i class="strike"></i></span></div></div><div class="col"><div class="sub">Masqué</div><div class="it no" id="s04-no0"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2.5"/><path d="M8 11V7.5a4 4 0 0 1 8 0V11"/></svg></span><span class="tx">Trésorerie<i class="strike"></i></span></div><div class="it no" id="s04-no1"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2.5"/><path d="M8 11V7.5a4 4 0 0 1 8 0V11"/></svg></span><span class="tx">Facturation<i class="strike"></i></span></div><div class="it no" id="s04-no2"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2.5"/><path d="M8 11V7.5a4 4 0 0 1 8 0V11"/></svg></span><span class="tx">Direction générale<i class="strike"></i></span></div></div></div>
+  </div>
+</div>
+</div>
+</div>
+<script>
+(function(){
+const tl = gsap.timeline({ paused: true });
+
+tl.fromTo("#s04-crop",{y:60,opacity:0,filter:"blur(12px)"},{y:0,opacity:1,filter:"blur(0px)",duration:0.7,ease:"expo.out"},0.05);
+tl.fromTo("#s04-who",{opacity:0,filter:"blur(8px)"},{opacity:1,filter:"blur(0px)",duration:0.2,ease:"power4.out"},0.25);
+tl.fromTo("#s04-label",{opacity:0},{opacity:1,duration:0.25,ease:"power2.out"},0.35);
+tl.fromTo("#s04-head .hw",{color:"#C3CBD6"},{color:"#0B1B33",duration:0.12,ease:"none",stagger:0.08},0.45);
+tl.fromTo("#s04-head .hw.acc",{color:"#C3CBD6"},{color:"#D94E2A",duration:0.12,ease:"none"},0.45 + 0.08 * 4);
+tl.fromTo("#s04-sc .sub",{opacity:0},{opacity:1,duration:0.25,ease:"power2.out",stagger:0.15},1.3);
+tl.fromTo("#s04-sc .it",{opacity:0,x:-24},{opacity:1,x:0,duration:0.45,ease:"expo.out",stagger:0.11},1.45);
+tl.fromTo("#s04-sc .it.no .strike",{scaleX:0},{scaleX:1,duration:0.35,ease:"power2.inOut",stagger:0.12},2.6);
+tl.to("#s04-all",{opacity:0,filter:"blur(8px)",duration:0.25,ease:"power3.in"},6.7);
+window.__timelines["s04"] = tl;
+})();
+</script>
+</template>

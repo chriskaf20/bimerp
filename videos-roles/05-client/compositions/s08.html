@@ -1,0 +1,38 @@
+<template>
+<style>
+#root{position:absolute;inset:0;overflow:hidden;font-family:Inter,sans-serif;color:#0B1B33;}
+.w{display:inline-block;will-change:filter,opacity}
+.acc{color:#D94E2A}
+.label{font:700 28px/1.2 Inter,sans-serif;color:#0042BD;letter-spacing:0}
+.head{font:700 78px/1.04 Oswald,sans-serif;color:#0B1B33;letter-spacing:-0.5px}
+.detail{font:400 32px/1.42 Inter,sans-serif;color:#475569}
+
+#s08-all{position:absolute;inset:0;background:#F4F6F9}
+#s08-claim{position:absolute;left:150px;top:250px;width:1600px;font:700 104px/1.04 Oswald,sans-serif;color:#0B1B33;letter-spacing:-0.5px}
+#s08-mark{position:absolute;left:150px;top:640px;display:flex;align-items:center;gap:56px}
+#s08-logo{height:250px;width:354px;background:#fff;border-radius:24px;padding:18px 24px;box-shadow:0 24px 50px -24px rgba(11,27,51,.35)}
+#s08-logo img{height:100%;width:auto;display:block}
+#s08-tag{font:400 36px/1.35 Inter,sans-serif;color:#475569;max-width:900px}</style>
+<div id="root" data-composition-id="s08" data-width="1920" data-height="1080">
+<div id="s08-sc" class="scene" style="position:absolute;inset:0">
+<div id="s08-all" class="all">
+  <div id="s08-claim" class="claim" data-hold><span class="w cw">Patrick</span> <span class="w cw">suit</span> <span class="w cw">ses</span> <span class="w cw">marchandises</span> <span class="w cw">sans</span> <span class="w cw acc">appeler</span></div>
+  <div id="s08-mark" class="mark">
+    <div id="s08-logo" class="logo"><img src="assets/bim-trans-logo.png" alt="BIM TRANS SARL"></div>
+    <div id="s08-tag" class="tag">Portail client · ERP BIM TRANS</div>
+  </div>
+</div>
+</div>
+</div>
+<script>
+(function(){
+const tl = gsap.timeline({ paused: true });
+
+tl.fromTo("#s08-claim .cw",{color:"#C3CBD6"},{color:"#0B1B33",duration:0.12,ease:"none",stagger:0.08},0.3);
+tl.fromTo("#s08-claim .cw.acc",{color:"#C3CBD6"},{color:"#D94E2A",duration:0.12,ease:"none"},0.7);
+tl.fromTo("#s08-logo",{clipPath:"inset(0% 100% 0% 0% round 24px)",opacity:1},{clipPath:"inset(0% 0% 0% 0% round 24px)",duration:0.7,ease:"expo.out"},1.58);
+tl.fromTo("#s08-tag",{opacity:0,filter:"blur(8px)"},{opacity:1,filter:"blur(0px)",duration:0.25,ease:"power4.out"},1.93);
+window.__timelines["s08"] = tl;
+})();
+</script>
+</template>
